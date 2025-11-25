@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EdgeChat Mentor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>EdgeChat Mentor</h1>
+      <p class="tagline">AI-powered study helper running on Cloudflare Workers AI.</p>
+    </header>
+
+    <section id="chat-container">
+      <div id="chatbox"></div>
+    </section>
+
+    <section class="input-container">
+      <input
+        id="input"
+        type="text"
+        placeholder="Ask a question about your classes, coding, or study plans..."
+        autocomplete="off"
+      />
+      <button id="send-btn">Send</button>
+    </section>
+  </main>
+
+  <script src="chat.js"></script>
+</body>
+</html>
